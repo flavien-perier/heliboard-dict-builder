@@ -1,0 +1,12 @@
+[tools]
+python = "3.14"
+uv = "latest"
+java = "temurin-21"
+
+[tasks.build]
+description = "Génère dist/personal_fr.dict"
+run = "uv run heliboard-dict-builder"
+
+[tasks.test]
+description = "Lance les tests"
+run = "uv run pytest -q"

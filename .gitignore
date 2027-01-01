@@ -1,0 +1,10 @@
+# Données personnelles : ne jamais versionner
+dist/
+*.dict
+*.combined
+sms-*.xml
+
+.cache/
+.venv/
+__pycache__/
+.pytest_cache/

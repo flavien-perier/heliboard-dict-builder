@@ -1,0 +1,16 @@
+[project]
+name = "heliboard-dict-builder"
+version = "0.1.0"
+description = "Génère un dictionnaire personnel pour HeliBoard à partir d'un wiki et de SMS envoyés"
+requires-python = ">=3.12"
+dependencies = ["markdown-it-py>=3"]
+
+[project.scripts]
+heliboard-dict-builder = "heliboard_dict_builder.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
