@@ -4,9 +4,9 @@ uv = "latest"
 java = "temurin-21"
 
 [tasks.build]
-description = "Génère dist/personal_fr.dict"
+description = "Generate dist/personal_fr.dict"
 run = "uv run heliboard-dict-builder"
 
 [tasks.test]
-description = "Lance les tests"
+description = "Run the tests"
 run = "uv run pytest -q"
